@@ -1,6 +1,6 @@
 {
   "name": "afk-ask-mcp",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "description": "MCP server for asking questions via Discord",
   "type": "module",
   "main": "dist/index.js",
